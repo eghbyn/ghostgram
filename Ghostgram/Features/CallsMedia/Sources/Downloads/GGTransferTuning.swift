@@ -37,7 +37,7 @@ enum GGTransferTuning {
                 parameters.partSize = max(parameters.partSize, boosted)
             }
             if parameters.pendingParts != 0 {
-                let boosted = mode == .maximum ? 12 : 8
+                let boosted = mode == .maximum ? 50 : 8
                 parameters.pendingParts = max(parameters.pendingParts, boosted)
             }
         })

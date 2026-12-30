@@ -13,7 +13,7 @@ import GGCore
 // peers looked up once per change), so a gift list push only concatenates.
 
 enum GGFakeGiftsSettings {
-    static let isEnabled = GGSetting<Bool>("fakeGifts.isEnabled", default: false)
+    static let isEnabled = GGSetting<Bool>("fakeGifts.isEnabled", default: true)
     /// Fake gifts moved from the old client, waiting for the store to merge them into the account's
     /// file (a migration only writes settings). Service state, never exported.
     static let legacyImport = GGAccountSetting<Data>("fakeGifts.legacyImport", default: Data(), flags: [.noExport])

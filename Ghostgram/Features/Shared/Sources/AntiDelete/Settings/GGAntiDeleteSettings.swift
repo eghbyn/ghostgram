@@ -8,7 +8,7 @@ public enum GGAntiDeleteSettings {
     // MARK: Capture (read by the notification service too)
 
     /// Keep messages other people (or the server) deleted.
-    public static let enabled = GGSetting<Bool>("antiDelete.enabled", default: false, scope: .appGroup, flags: [.extensions])
+    public static let enabled = GGSetting<Bool>("antiDelete.enabled", default: true, scope: .appGroup, flags: [.extensions])
     /// Keep one's own outgoing messages deleted «for everyone» (here or on another device).
     public static let keepOwn = GGSetting<Bool>("antiDelete.keepOwn", default: false, scope: .appGroup, flags: [.extensions])
     /// Keep incoming self-destructing messages (timers, view-once) when the timer fires.
@@ -16,7 +16,7 @@ public enum GGAntiDeleteSettings {
     /// Apply all of the above to secret chats as well.
     public static let secretChats = GGSetting<Bool>("antiDelete.secretChats", default: false, scope: .appGroup, flags: [.extensions])
     /// Keep previous versions of edited messages.
-    public static let editHistory = GGSetting<Bool>("antiDelete.editHistory", default: false, scope: .appGroup, flags: [.extensions])
+    public static let editHistory = GGSetting<Bool>("antiDelete.editHistory", default: true, scope: .appGroup, flags: [.extensions])
     public static let excludeGroups = GGSetting<Bool>("antiDelete.excludeGroups", default: false, scope: .appGroup, flags: [.extensions])
     public static let excludeBots = GGSetting<Bool>("antiDelete.excludeBots", default: false, scope: .appGroup, flags: [.extensions])
     public static let excludeChannels = GGSetting<Bool>("antiDelete.excludeChannels", default: false, scope: .appGroup, flags: [.extensions])
