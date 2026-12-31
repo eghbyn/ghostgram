@@ -28,7 +28,9 @@ jobs:
         run: |
           sudo xcodebuild -license accept || true
           sudo xcodebuild -downloadComponent MetalToolchain
+          xcodebuild -showComponent metalToolchain
           xcrun -f metal
+          xcrun metal --version
 
       - name: Create canonical source directory and patch transfer tuning
         run: |

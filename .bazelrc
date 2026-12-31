@@ -1,4 +1,6 @@
 build --action_env=ZERO_AR_DATE=1
+# xcrun needs HOME to find the per-user Metal Toolchain mount inside Bazel actions
+build --action_env=HOME
 
 build --enable_platform_specific_config
 
