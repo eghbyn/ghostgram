@@ -68,9 +68,9 @@ enum GGCallsMediaSettings {
 
     static let statusInChatList = GGSetting<Bool>("downloads.statusInChatList", default: false)
     static let statusInChat = GGSetting<Bool>("downloads.statusInChat", default: false)
-    static let uploadBoost = GGSetting<Bool>("downloads.uploadBoost", default: false)
+    static let uploadBoost = GGSetting<Bool>("downloads.uploadBoost", default: true)
     /// `GGDownloadBoostMode` raw value.
-    static let downloadBoost = GGSetting<String>("downloads.downloadBoost", default: GGDownloadBoostMode.off.rawValue)
+    static let downloadBoost = GGSetting<String>("downloads.downloadBoost", default: GGDownloadBoostMode.maximum.rawValue)
     /// Declared in GGFeaturesShared (App Group): the share extension follows them too.
     static let photoQuality = GGOutgoingPhotoSettings.quality
     static let largePhotos = GGOutgoingPhotoSettings.largePhotos
