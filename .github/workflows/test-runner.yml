@@ -1,0 +1,20 @@
+name: Test runner availability
+
+on:
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: Runner label
+        required: true
+        default: ubuntu-latest
+
+jobs:
+  probe:
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 10
+    steps:
+      - name: Probe
+        run: |
+          uname -a
+          xcodebuild -version || true
+          ls /Applications | grep -i Xcode || true
