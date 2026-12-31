@@ -24,6 +24,12 @@ jobs:
           sudo xcode-select -s "/Applications/Xcode_${XCODE_VERSION}.app/Contents/Developer"
           xcodebuild -version
 
+      - name: Install Metal Toolchain
+        run: |
+          sudo xcodebuild -license accept || true
+          sudo xcodebuild -downloadComponent MetalToolchain
+          xcrun -f metal
+
       - name: Create canonical source directory and patch transfer tuning
         run: |
           set -eux
